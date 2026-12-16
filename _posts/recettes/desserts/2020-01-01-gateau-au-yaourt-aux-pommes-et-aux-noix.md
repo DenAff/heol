@@ -1,5 +1,5 @@
 ---
-title: gâteau au yaourt aux pommes et aux noix
+title: Gâteau au yaourt aux pommes et aux noix
 layout: posts
 custom_css: posts
 permalink: /recettes/:title
